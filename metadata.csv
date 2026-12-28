@@ -1,0 +1,33 @@
+filename,condition,raincoat_color,source_code
+01_biasa_depan.jpeg,Biasa,-,S1
+02_biasa_kiri.jpeg,Biasa,-,S2
+03_biasa_kanan.jpeg,Biasa,-,S3
+04_biasa_belakang.jpeg,Biasa,-,S4
+05_masker_depan.jpeg,Masker,-,S5
+06_masker_kiri.jpeg,Masker,-,S6
+07_masker_belakang.jpeg,Masker,-,S7
+08_masker_kanan.jpeg,Masker,-,S8
+09_helm_kiri.jpeg,Helm,-,S9
+10_helm_belakang.jpeg,Helm,-,S10
+11_helm_kanan.jpeg,Helm,-,S11
+12_helm_depan.jpeg,Helm,-,S12
+13_biru_depan.jpeg,Jas Hujan,Biru,S13
+14_biru_kiri.jpeg,Jas Hujan,Biru,S14
+15_biru_belakang.jpeg,Jas Hujan,Biru,S15
+16_biru_kanan.jpeg,Jas Hujan,Biru,S16
+17_merah_depan.jpeg,Jas Hujan,Merah,S17
+18_merah_kiri.jpeg,Jas Hujan,Merah,S18
+19_merah_belakang.jpeg,Jas Hujan,Merah,S19
+20_merah_kanan.jpeg,Jas Hujan,Merah,S20
+21_kuning_depan.jpeg,Jas Hujan,Kuning,S21
+22_kuning_kiri.jpeg,Jas Hujan,Kuning,S22
+23_kuning_belakang.jpeg,Jas Hujan,Kuning,S23
+24_kuning_kanan.jpeg,Jas Hujan,Kuning,S24
+25_hijau_depan.jpeg,Jas Hujan,Hijau,S25
+26_hijau_kanan.jpeg,Jas Hujan,Hijau,S26
+27_hijau_belakang.jpeg,Jas Hujan,Hijau,S27
+28_hijau_kiri.jpeg,Jas Hujan,Hijau,S28
+29_gabungan_depan.jpeg,Gabungan,-,S29
+30_gabungan_kiri.jpeg,Gabungan,-,S30
+31_gabungan_belakang.jpeg,Gabungan,-,S31
+32_gabungan_kanan.jpeg,Gabungan,-,S32

@@ -1,0 +1,60 @@
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-27 15:35:17.309214
+Waktu selesai: 2026-12-27 15:35:33.997734
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-27 15:40:20.536425
+Waktu selesai: 2026-12-27 15:40:36.650936
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-28 02:42:51.884523
+Waktu selesai: 2026-12-28 02:43:09.654802
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-28 15:34:17.114551
+Waktu selesai: 2026-12-28 15:34:50.159691
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-28 20:13:56.940313
+Waktu selesai: 2026-12-28 20:14:29.363210
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-28 20:23:45.311250
+Waktu selesai: 2026-12-28 20:24:15.990221
+Confidence threshold: 0.5
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 22
+Foto tidak terdeteksi: 10

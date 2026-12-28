@@ -1,0 +1,6 @@
+﻿condition,total_foto,foto_terdeteksi,total_person,rata_rata_confidence,foto_tidak_terdeteksi,detection_rate
+Biasa,4,4,4,0.7949968129396439,0,100.0
+Gabungan,4,4,4,0.741761788725853,0,100.0
+Helm,4,4,4,0.8250416666269302,0,100.0
+Jas Hujan,16,11,11,0.6199091970920563,5,68.75
+Masker,4,4,4,0.8052710592746735,0,100.0
