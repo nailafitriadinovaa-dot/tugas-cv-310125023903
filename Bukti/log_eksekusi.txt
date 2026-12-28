@@ -58,3 +58,13 @@ ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
 Jumlah foto: 32
 Foto terdeteksi: 22
 Foto tidak terdeteksi: 10
+
+========================================
+NIM: 310125023903
+Waktu mulai: 2026-12-29 02:42:23.745230
+Waktu selesai: 2026-12-29 02:42:38.694333
+Confidence threshold: 0.25
+ROI proporsional: x=0.1156, y=0.2100, lebar=0.7200, tinggi=0.7900
+Jumlah foto: 32
+Foto terdeteksi: 27
+Foto tidak terdeteksi: 5
