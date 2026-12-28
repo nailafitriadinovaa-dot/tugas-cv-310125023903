@@ -22,12 +22,15 @@ pip install ultralytics opencv-python pandas matplotlib openpyxl
 ## Fitur
 - Deteksi kelas person dengan YOLO11n
 - Pengaturan confidence threshold
-- Pemilihan ROI yang dapat disimpan
 - Gambar hasil anotasi bounding box
-- Ringkasan dan grafik per kondisi
+- Batch processing semua foto
+- Pemilihan dan penyimpanan ROI
+- Folder hasil terpisah per threshold
+- Ringkasan dan detection rate per kondisi
+- Grafik statistik
 - Analisis warna jas hujan
 - Ekspor hasil ke CSV dan Excel
-- Log eksekusi
+- Log eksekusi dan waktu inferensi
 
 ## Hasil (threshold 0.25)
 | Kondisi | Terdeteksi | Rata-rata confidence |
@@ -41,4 +44,4 @@ pip install ultralytics opencv-python pandas matplotlib openpyxl
 Rata-rata confidence dihitung dari foto yang terdeteksi.
 
 ## Jurnal
-Scan jurnal tulis tangan: `jurnal.pdf`
+Scan jurnal tulis tangan: `jurnal_310125023903.pdf`
